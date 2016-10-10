@@ -46,7 +46,7 @@ You can add routes with callback functions or closures. This will allow you to a
 
 ```
 $router->get("/test", function() {
-	echo View::render("main/test");
+	echo $this->view->render("main/test");
 });
 ```
 By this route you will be able to render the file `test.php`, this file is inside of folder `app/views/main`.
