@@ -49,7 +49,7 @@ $router->get("test", function() {
 	echo $this->view->render("main/test");
 });
 ```
-By this route you will be able to render the file `test.php`, this file is inside of folder `app/views/main`.
+By this route you will be able to render the view `test`, this file is inside of folder `app/views/main`.
 
 Or if you want to return some value or text, just do that:
 
