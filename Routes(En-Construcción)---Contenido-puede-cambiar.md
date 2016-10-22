@@ -28,15 +28,15 @@ Then if you want to add a route for view a form to login, you will have to do:
  * Finally the function (Login)
  */
 
-$router->get("/login", "app\controllers\Main@login");
+$router->get("login", "app\controllers\Main@login");
 ```
 ## Parameters inside a route
 
 You can give or pass parameters inside your route. If you want to edit or remove some client, you will have to code it like this:
 
 ```
-$router->get("/clients/(:id)/edit", "app\controllers\Main@edit[id]");
-$router->get("/clients/(:id)/remove", "app\controllers\Main@remove[id]");
+$router->get("clients/[:any]/edit", "app\controllers\Main@edit]");
+$router->get("clients/[:any]/remove", "app\controllers\Main@remove]");
 ```
 Throught this routes, you will be able to edit or remove some client from your database, obviously you need to define your controller properly with your tables from your database.
 
@@ -45,7 +45,7 @@ Throught this routes, you will be able to edit or remove some client from your d
 You can add routes with callback functions or closures. This will allow you to add functions or render some views without need a controller. An example:
 
 ```
-$router->get("/test", function() {
+$router->get("test", function() {
 	echo $this->view->render("main/test");
 });
 ```
@@ -54,7 +54,7 @@ By this route you will be able to render the file `test.php`, this file is insid
 Or if you want to return some value or text, just do that:
 
 ```
-$router->get("/hello", function() {
+$router->get("hello", function() {
 	return "Hello World!";
 });
 ```
