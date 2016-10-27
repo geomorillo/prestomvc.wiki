@@ -35,8 +35,8 @@ $router->get("login", "app\controllers\Main@login");
 You can give or pass parameters inside your route. If you want to edit or remove some client, you will have to code it like this:
 
 ```
-$router->get("clients/[:any]/edit", "app\controllers\Main@edit]");
-$router->get("clients/[:any]/remove", "app\controllers\Main@remove]");
+$router->get("clients/[:any]/edit", "app\controllers\Main@edit");
+$router->get("clients/[:any]/remove", "app\controllers\Main@remove");
 ```
 Throught this routes, you will be able to edit or remove some client from your database, obviously you need to define your controller properly with your tables from your database.
 
