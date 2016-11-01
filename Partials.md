@@ -1,0 +1,1 @@
+Partials are views without a template, can be dynamically generated or not.
