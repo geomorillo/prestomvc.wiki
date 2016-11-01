@@ -2,7 +2,7 @@
 
 The framework can manage the routes with the file `routes.php`. You can find this file on the folder `app/routes.php`.
 
-The file will contain all routes of your application. This file contains:
+The file will contain all routes of your application:
 ```
 namespace app;
 use system\core\View;
@@ -17,9 +17,9 @@ use system\core\View;
 
 $router->get("/","app\controllers\Main@index");
 ```
-The line `$router->get("/","app\controllers\Main@index");` get the two parameters. The **first parameter** will obtain the route that will be request by the client, and finally the **second parameter** obtain the controller name and the respective method.
+The **first parameter** will obtain the route that will be request by the client, and finally the **second parameter** obtain the controller name and the respective method.
 
-## Adding some route to your application
+## Adding some routes to your application
 
 Then if you want to add a route for view a form to login, you will have to do:
 ```
@@ -46,12 +46,13 @@ You can add routes with callback functions or closures. This will allow you to a
 
 ```
 $router->get("test", function() {
-	echo $this->view->render("main/test");
+        $view = new View()
+	echo $view->render("main/test");
 });
 ```
 By this route you will be able to render the view `test`, this file is inside of folder `app/views/main`.
 
-Or if you want to return some value or text, just do that:
+Or if you want to return some value or text, just do:
 
 ```
 $router->get("hello", function() {
