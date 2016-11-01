@@ -1,0 +1,1 @@
+Assets are images, css, fonts, scripts, etc you can include on your app (Docs soon)
