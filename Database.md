@@ -15,13 +15,13 @@ $db = Database::connect();
 
 ### table()  select() :
  - select all data from `test` table :
-    ```php
+    ```
     $allData = $db->table('test')->select();
     
     print_r($allData);
     ```
 - select `id`, `name`, `email` fro all users from `users` table
-    ```php
+    ```
     $coustomFields = $db->table('users')->select(['id', 'name', 'email']);
     
     print_r($coustomFields);
