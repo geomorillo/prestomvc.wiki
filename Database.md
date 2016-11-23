@@ -79,7 +79,7 @@ $db = Database::connect();
     ```
 ### first() :
 
-```php
+```
  $db->table('posts')
         ->where('id', 5)
         ->orWhere('id', 3)
