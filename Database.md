@@ -117,12 +117,12 @@ $db->table('posts')
 ```
 
 ### update() :
-if we need to update user name to 'ali' where his id is 5 :
+if we need to update user name to 'geo' where his id is 5 :
 ```
 $db->table('users')
     ->where('id', 5)
     ->update([
-        'name' => 'ali'
+        'name' => 'geo'
     ]);
 ```
 update all posts title like (`test`) to (`this is a test post`)
@@ -140,11 +140,11 @@ $db->table('users')
     ->where('id', 105)
     ->delete();
 ```
-delete all posts `voted < 2 ` and `visetors < 200 ` or `id is 2`
+delete all posts `voted < 2 ` and `visitors < 200 ` or `id is 2`
 ```
 $db->table('posts')
     ->where('vote', "<", 2)
-    ->where('visetors', '<', 200)
+    ->where('visitors', '<', 200)
     ->orWhere('id', 2)
     ->delete();
 ```
