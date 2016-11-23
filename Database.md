@@ -30,6 +30,7 @@ $db = Database::connect();
 ### where() :
 
 - select `post` where its `id` is equal 5
+
     ```
     $post = $db->table('posts')->where('id', '=', 5)->select();
 
@@ -46,12 +47,12 @@ $db = Database::connect();
     ```
     $post = $db->table('posts')
     ->where('vote', '>', 5)
-        ->where('visetors', '>', 200)
+        ->where('visitors', '>', 200)
         ->select();
     // Custom fields
      $post = $db->table('posts')
         ->where('vote', '>', 5)
-        ->where('visetors', '>', 200)
+        ->where('visitors', '>', 200)
         ->select(['id', 'title', 'body']);
     ```
     you can use `where` chaining it to infinite
