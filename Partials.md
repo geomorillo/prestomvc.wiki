@@ -12,7 +12,7 @@ If you have a complex page made up of several logical pieces, it can be helpful 
 
 # Declaring Partials
 
-Partial views are created like any other view: you create a .php file within the Views folder or Template folder. There is no semantic difference between a partial view and a regular view. You can have a view that is returned directly from a controller, and the same view can be used as a partial view. The main difference between how a view and a partial view are rendered is that partial view do use a template.
+Partial views are created like any other view: you create a .php file within the Views folder or Template folder. There is no semantic difference between a partial view and a regular view. You can have a view that is returned directly from a controller, and the same view can be used as a partial view. The main difference between how a view and a partial view are rendered is that partial view do not use a template.
 
 # Using a Partial 
 
