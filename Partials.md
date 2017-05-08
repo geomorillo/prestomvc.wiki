@@ -10,7 +10,8 @@ Partial are an effective way of breaking up large views into smaller components.
 
 If you have a complex page made up of several logical pieces, it can be helpful to work with each piece as its own partial view. Each piece of the page can be viewed in isolation from the rest of the page, and the view for the page itself becomes much simpler since it only contains the overall page structure and calls to render the partial views.
 
+# Declaring Partials
 
-
+Partial views are created like any other view: you create a .php file within the Views folder or Template folder. There is no semantic difference between a partial view and a regular view. You can have a view that is returned directly from a controller, and the same view can be used as a partial view. The main difference between how a view and a partial view are rendered is that partial view do use a template.
 
 Note: Some of the texts are taken from https://docs.microsoft.com/en-us/aspnet/core/mvc/views/partial
