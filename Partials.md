@@ -14,4 +14,58 @@ If you have a complex page made up of several logical pieces, it can be helpful 
 
 Partial views are created like any other view: you create a .php file within the Views folder or Template folder. There is no semantic difference between a partial view and a regular view. You can have a view that is returned directly from a controller, and the same view can be used as a partial view. The main difference between how a view and a partial view are rendered is that partial view do use a template.
 
+# Using a Partial 
+
+From within a controller you can simply use **********************$this->view->partial('views/mypartial');********************** the php extension is not needed, as it works as any view you can echo it directly but in order to use it with a normal view you need to pass it inside the data variable.
+
+```````````
+ public function index()
+   {
+      data["navside"] = $this->view->partial("blog/admin/navside_partial");
+      echo $this->view->render("blog/admin/dashboard", data);
+  }
+
+```````````
+
+
+
+**********************....blog/admin/navside_partial.php**********************
+
+```````````
+<nav class="navbar-default navbar-side" role="navigation">
+    <div class="sidebar-collapse">
+        <ul class="nav" id="main-menu">
+            <li class="active-link">
+                <a href="/admin" ><i class="fa fa-desktop "></i>Dashboard <span class="badge"></span></a>
+            </li>
+            <li>
+                <a href="/admin/menu"><i class="fa fa-table "></i>Menu principal <span class="badge"></span></a>
+            </li>
+            <li>
+                <a href="/admin/categorias"><i class="fa fa-table "></i>Categorias <span class="badge"></span></a>
+            </li>
+            <li >
+                <a href="/admin/articulos"><i class="fa fa-edit "></i>Artículo <span class="badge"></span></a>
+            </li>
+            <li >
+                <a href="/admin/recursos"><i class="fa fa-edit "></i>Recursos <span class="badge"></span></a>
+            </li>
+        </ul>
+    </div>
+
+</nav>
+```````````
+
+and inside the dashboard view you can call it easily with the **********************$navside********************** variable
+
+**********************....blog/admin/dashboard.php**********************
+
+```````````
+<div>  <?=$navside?>  </div>
+```````````
+
+As a partial is like a normal view you can pass data to a it with the data variable **********************$this->view->partial('views/mypartial',$data)**********************
+
+
+
 Note: Some of the texts are taken from https://docs.microsoft.com/en-us/aspnet/core/mvc/views/partial
