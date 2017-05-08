@@ -64,6 +64,7 @@ and inside the dashboard view you can call it easily with the ******************
 <div>  <?=$navside?>  </div>
 ```````````
 
+
 As a partial is like a normal view you can pass data to a it with the data variable **********************$this->view->partial('views/mypartial',$data)**********************
 
 
