@@ -5,7 +5,7 @@ The whole point of having this is that you can define routes (views) with differ
 
 ## The assets config file
 
-_The first thing you have to do is edit your assets.php config file inside the /config/assets.php, here is a typical example:_
+The first thing you have to do is edit your assets.php config file inside the app/config/assets.php, here is a typical example:
 
 ```php
 use system\core\Assets;
@@ -23,7 +23,7 @@ Assets::group($js);
 
 ```
 
-_Obviously the Assets class is optional and you can add images, css, and javascripts like you normally do in any html application_
+**_Obviously the Assets class is optional and you can add images, css, and javascripts like you normally do in any html application_**
 
 ## Assets::get method
 
