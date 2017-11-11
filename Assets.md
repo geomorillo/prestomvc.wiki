@@ -5,7 +5,7 @@ The whole point of having this is that you can define routes (views) with differ
 
 ## The assets config file
 
-The first thing you have to do is edit your assets.php config file inside the /config/assets.php, here is a typical example:
+_The first thing you have to do is edit your assets.php config file inside the /config/assets.php, here is a typical example:_
 
 ```php
 use system\core\Assets;
@@ -22,3 +22,19 @@ $js = ["js" => [ "js/jquery.min.js", "js/bootstrap.min.js"]];
 Assets::group($js);
 
 ```
+
+_Obviously the Assets class is optional and you can add images, css, and javascripts like you normally do in any html application_
+
+## Assets::get method
+
+## Assets::getAll method
+
+## Assets::add method
+
+## Assets::group method
+
+## Assets::addToGroup method
+
+
+
+
