@@ -30,8 +30,10 @@ return [
 As in any presto app there is a **modules/dashboard/routes.php** file where the module's routes should be made with the module path included
 
 ```php
-$router->get("prueba","modules\dashboard\controllers\Dashboard@index");
+$router->get("mymodule","modules\dashboard\controllers\Dashboard@index");
 ```
+This new route "mymodule" will act as any other route in your main application so for example when calling the module you should do it like this https://mydomain/mymodule
+
 Note: Short routes are not supported for modules.
 
 ## Namespaces
