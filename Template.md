@@ -1,12 +1,10 @@
-#Templates
-
 The templates are the way to apply different styles or designs to your application. Trough this class you can decide what design need to use for an specific page.
 
-To use templates, you have to modify the default template, which is **app/templates/default**... There you'll find header.php and footer.php files, where are define the content with **HTML, CSS and Javascript language**.
+To use templates, you have to modify the default template, which is in **app/templates/default**... There you'll find the header.php and footer.php files, wich define the page's design with **HTML, CSS and Javascript language**.
 
 ## Default Template
 
-This folder have the main template or the template in case that you don't select one.
+This folder has the main template just in case that you don't select one.
 
 To select your template you need to write in your controller the next code:
 
@@ -41,6 +39,7 @@ The function only need to parameters **path or route** and **data**, but the las
 ```php
 $this->data['navbar'] = $this->view->partial("templates/default/navbar");
 ```
+This means that the array data contains your partial inside the navbar variable.
 
 **NOTE**
 
@@ -58,4 +57,4 @@ You can have all the templates that you need, and only need to create folders wi
 
 To use the templates only need to use the function **useTemplate("nameofyourtemplate")** before to call the **render** function.
 
-Finally, if don't want to use an template you can modify the **default folder or template**.
+Finally, if don't want to use an template you can modify the **default folder or template** deleting its contents.
