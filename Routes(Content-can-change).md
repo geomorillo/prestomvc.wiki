@@ -19,6 +19,13 @@ $router->get("/","app\controllers\Main@index");
 ```
 The **first parameter** will obtain the route that will be request by the client, and finally the **second parameter** obtain the controller name and the respective method.
 
+## Short routes
+If you are sure you will have all your clases inside de **app\controllers\** folder then you dont need to specify its path instead just use the shorthand version.
+```
+$router->get("/","Main@index");
+``` 
+
+
 ## Adding some routes to your application
 
 Then if you want to add a route for view a form to login, you will have to do:
