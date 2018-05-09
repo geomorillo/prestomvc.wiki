@@ -33,7 +33,8 @@ As in any presto app there is a **modules/dashboard/routes.php** file where the 
 $router->get("prueba","modules\dashboard\controllers\Dashboard@index");
 ```
 Note: Short routes are not supported for modules.
-# Namespaces
+
+## Namespaces
 
 Controllers should have the module folder included in their namespace
 ```php
