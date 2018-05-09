@@ -67,7 +67,7 @@ $router->get("hello", function() {
 });
 ```
 ## Middleware Routing
-Middleware routing allows you to define custom names for your middleware function so you can override the default function names "before" and "after" that are inside the controller, and this middleware will only execute in this route.
+Middleware routing allows you to define custom names for your middleware function so you can override the default function names "before" and "after" that are inside the controller, and this middleware will only execute on this route.
 ```
 $router->get("clients/[:any]/edit", "app\controllers\Main@edit","mybefore","myafter");
 ```
