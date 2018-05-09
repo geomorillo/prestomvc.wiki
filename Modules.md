@@ -1,1 +1,0 @@
-Should write soon this docs patience please
