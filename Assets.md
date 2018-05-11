@@ -49,14 +49,14 @@ Will create a group of assets the group's name must be unique
 $js = ["js" => [ "js/jquery.min.js", "js/bootstrap.min.js"]]; //this group's name is js
 Assets::group($js);
 ```
-## Assets::addToGroup(string $groupname,string $assetpath); // 
+## Assets::addToGroup(string $groupname,string $assetpath); 
 
 Adds an asset to a group already defined by Assets::group
  
 ```php
-        Assets::addToGroup("admincss", "css/jquery-te-1.4.0.css");
-        Assets::addToGroup("adminjs", "js/jquery-te-1.4.0.min.js");
-        Assets::addToGroup("adminjs", "js/articulos.js");
+Assets::addToGroup("admincss", "css/jquery-te-1.4.0.css");
+Assets::addToGroup("adminjs", "js/jquery-te-1.4.0.min.js");
+Assets::addToGroup("adminjs", "js/articulos.js");
 ```
 
 ## Usage on templates
