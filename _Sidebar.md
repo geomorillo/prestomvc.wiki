@@ -4,6 +4,3 @@
 * [File][file]
 * [Folder][folder]
 [paginator]: https://github.com/geomorillo/prestomvc/wiki/paginator
-[number]: https://github.com/geomorillo/prestomvc/wiki/number
-[file]: https://github.com/geomorillo/prestomvc/wiki/file
-[folder]: https://github.com/geomorillo/prestomvc/wiki/folder
