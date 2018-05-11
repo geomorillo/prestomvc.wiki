@@ -1,7 +1,7 @@
 # Assets
 
 With assets you can add life to your application, images, css, javascript are an example of assets supported by PRESTOMVC and can use in your project, the Assets class has an api that you can use to simplify including these static files, normally you can put them inside the app/assets folder and call them in a view, template or a controller.
-The whole point of having this is that you can define routes (views) with different javascript or css inside the controller, or template.
+The whole point of having this is that you can define routes (views) with different javascript or css inside the controller, or templates.
 
 ## The assets config file
 
