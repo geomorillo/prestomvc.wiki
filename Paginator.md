@@ -6,7 +6,7 @@ This helper allow you to save up many lines of code. You don't need to write cod
 
 You need to write the next lines on your controller. Well, first the implement of the Paginator, and next the function. Example:
 
-```
+```php
 use system\helpers\Paginator;
 
 class Users extends Controller {
@@ -35,7 +35,7 @@ To do that, you have to go to your view and write the table HTML code. Next, you
 
 How to show them on my view. It's very simple. Just write your HTML code and inside of your code write the next lines.
 
-```
+```php
 <?php
       foreach($users["queries"] as $user) {
             echo "<td>$user->name</td>";
