@@ -15,7 +15,7 @@ have access to Database's api which you can read in the docs . Inside the model 
 object that has the connection with the database. 
 
 
-```
+```php
 namespace app\models;
 use system\core\Model;
 class Test extends Model
@@ -31,7 +31,7 @@ class Test extends Model
 This the recommended way when working with table relations, here you hava access to NotOrm's api, you can find the 
 docs with some examples inside the wiki or in NotOrm's website http://www.notorm.com/#api, also in this model you 
 have available the $db object that has the connection with the database.
-
+```php
 namespace app\models;
 
 use system\core\NotOrmModel;
@@ -50,11 +50,11 @@ class Test extends NotOrmModel
         return $this->db->users();
     }
 }
-
+```
 # Models and Controllers
 In this example i will be using the before defined Test NotOrm model
 
-```
+```php
 namespace app\controllers;
 
 use system\core\Controller;
