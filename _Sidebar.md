@@ -9,6 +9,8 @@
 
 * [DbConfig][dbconfig]
 
+* [Encrypter][encrypter]
+
 [paginator]: https://github.com/geomorillo/prestomvc/wiki/paginator
 
 [number]: https://github.com/geomorillo/prestomvc/wiki/paginator
@@ -18,3 +20,5 @@
 [dbconfig]: https://github.com/geomorillo/prestomvc/wiki/paginator
 
 [folder]: https://github.com/geomorillo/prestomvc/wiki/paginator
+
+[encrypter]: https://github.com/geomorillo/prestomvc/wiki/encrypter
