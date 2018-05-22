@@ -35,7 +35,7 @@ $lengh = 32;
 $bytes = get_random_bytes($lenght); 
 ```
 
-**Using the key helper**
+# Key helper**
 
 ```
     public function key() {
