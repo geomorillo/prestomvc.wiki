@@ -9,7 +9,7 @@
 
 * [DbConfig][dbconfig]
 
-* [Encrypter][encrypter]
+* [Key][encrypter]
 
 [paginator]: https://github.com/geomorillo/prestomvc/wiki/paginator
 
