@@ -2,7 +2,7 @@
 
 The framework can manage the routes with the file `routes.php`. You can find this file on the folder `app/routes.php`.
 
-The file will contain all routes of your application:
+The file will contain all routes in your application:
 ```
 namespace app;
 use system\core\View;
@@ -17,18 +17,26 @@ use system\core\View;
 
 $router->get("/","app\controllers\Main@index");
 ```
-The **first parameter** will obtain the route that will be request by the client, and finally the **second parameter** obtain the controller name and the respective method.
+The **first parameter** will obtain the route that will be requested by the client,  the **second parameter** represents the controller's name and its method. Like this : app\controllers\\*Controller@function*
 
 ## Short routes
-If you are sure you will have all your clases inside de **app\controllers\** folder then you dont need to specify its path instead just use the shorthand version.
+If you are sure you will have all your clases inside de *app\controllers\\* folder then you dont need to specify its path instead just use the shorthand version.
 ```
 $router->get("/","Main@index");
 ``` 
+## Http Verbs 
 
+Presto supports these verbs GET,POST,PUT,DELETE,ANY example:
+
+$router->get("/","Main@index");
+$router->post("/","Main@index");
+$router->put("/","Main@index");
+$router->delete("/","Main@index");
+$router->any("/","Main@index");  // this should allow to connect to any http verb
 
 ## Adding some routes to your application
 
-Then if you want to add a route for view a form to login, you will have to do:
+Then if you want to add a route for view a form to login, you will have to do it like this:
 ```
 /* You need to define the method (GET or POST)
  * Then you will have to define the controller app\controllers\(Your Controller)
@@ -39,13 +47,15 @@ $router->get("login", "app\controllers\Main@login");
 ```
 ## Parameters inside a route
 
-You can give or pass parameters inside your route. If you want to edit or remove some client, you will have to code it like this:
-
+You can give or pass parameters inside your route, currently supported 
+[:any] -> accept all characters including special chars like /*-+{ñ)(
+[:num] -> only numbers
+[:all] -> should receive any alphacharacter excluding special chars like * ( , ñ
 ```
 $router->get("clients/[:any]/edit", "app\controllers\Main@edit");
 $router->get("clients/[:any]/remove", "app\controllers\Main@remove");
 ```
-Through this routes, you will be able to edit or remove some client from your database, obviously you need to define your controller properly with your tables from your database.
+
 
 ## Closures routes
 
