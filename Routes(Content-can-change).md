@@ -47,13 +47,17 @@ $router->get("login", "app\controllers\Main@login");
 ```
 ## Parameters inside a route
 
-You can give or pass parameters inside your route, currently supported 
+You can give or pass parameters inside your route to a function, currently supported:
+```
 [:any] -> accept all characters including special chars like /*-+{ñ)(
 [:num] -> only numbers
 [:all] -> should receive any alphacharacter excluding special chars like * ( , ñ
 ```
+
+```
 $router->get("clients/[:any]/edit", "app\controllers\Main@edit");
 $router->get("clients/[:any]/remove", "app\controllers\Main@remove");
+$router->get("clients/remove/[:any]", "app\controllers\Main@remove");
 ```
 
 
